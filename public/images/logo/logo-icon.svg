@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none" role="img" aria-label="Greedy Spot">
+  <title>Greedy Spot</title>
+  <rect x="3" y="3" width="38" height="38" fill="#0A0A0A"/>
+  <rect x="0" y="0" width="38" height="38" fill="#D4FF00" stroke="#0A0A0A" stroke-width="2"/>
+  <text
+    x="19"
+    y="28"
+    text-anchor="middle"
+    font-family="'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif"
+    font-weight="800"
+    font-size="22"
+    fill="#7C3AED"
+  >G</text>
+</svg>

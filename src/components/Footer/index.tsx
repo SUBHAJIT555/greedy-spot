@@ -191,6 +191,13 @@ const Footer = () => {
               <span className="font-extrabold text-sunny-yellow">
                 {siteConfig.brand.name}
               </span>
+              {" · "}
+              <a
+                href={siteConfig.brand.url}
+                className="font-semibold text-white/80 hover:text-sunny-yellow"
+              >
+                {siteConfig.brand.domain}
+              </a>
               . All rights reserved.
             </p>
 

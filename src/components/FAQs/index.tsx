@@ -184,10 +184,10 @@ const FAQs = () => {
 
                 <div className="mt-4 flex flex-col gap-2 border-2 border-ink bg-cream p-4 text-sm sm:flex-row sm:flex-wrap sm:gap-x-6 sm:gap-y-2">
                   <a
-                    href={`mailto:${brand.email.support}`}
+                    href={`mailto:${brand.email.general}`}
                     className="font-extrabold text-green-600 hover:text-green-700"
                   >
-                    {brand.email.support}
+                    {brand.email.general}
                   </a>
                   <a
                     href={`tel:${brand.phone.replace(/\s/g, "")}`}
@@ -206,7 +206,7 @@ const FAQs = () => {
                     Contact Us
                   </Link>
                   <a
-                    href={`mailto:${brand.email.support}`}
+                    href={`mailto:${brand.email.general}`}
                     className="inline-flex items-center justify-center border-2 border-ink bg-white px-6 py-3 text-sm font-bold text-ink shadow-brutal-sm transition-all duration-150 hover:translate-x-0.5 hover:translate-y-0.5 hover:bg-cream hover:shadow-none"
                   >
                     Email Support

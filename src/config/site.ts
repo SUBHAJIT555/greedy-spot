@@ -1,11 +1,13 @@
 export const siteConfig = {
   brand: {
     name: "Greedy Spot",
+    domain: "greedy-spot.com",
+    url: "https://greedy-spot.com",
     email: {
-      support: "support@greedy-spot.com",
-      privacy: "privacy@greedy-spot.com",
-      legal: "legal@greedy-spot.com",
       general: "info@greedy-spot.com",
+      support: "info@greedy-spot.com",
+      privacy: "info@greedy-spot.com",
+      legal: "info@greedy-spot.com",
     },
     phone: "+91 9876543210",
     address: {

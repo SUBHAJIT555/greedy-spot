@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none">
+  <rect width="180" height="180" fill="#EEEEEE"/>
+  <rect x="24" y="24" width="132" height="132" fill="#0A0A0A"/>
+  <rect x="12" y="12" width="132" height="132" fill="#D4FF00" stroke="#0A0A0A" stroke-width="8"/>
+  <text
+    x="78"
+    y="112"
+    text-anchor="middle"
+    font-family="system-ui, -apple-system, BlinkMacSystemFont, sans-serif"
+    font-weight="800"
+    font-size="88"
+    fill="#7C3AED"
+  >G</text>
+</svg>
