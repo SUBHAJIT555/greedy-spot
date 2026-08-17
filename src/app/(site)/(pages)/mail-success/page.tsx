@@ -1,14 +1,9 @@
 import React from "react";
 import MailSuccess from "@/components/MailSuccess";
-import { siteConfig } from "@/config/site";
-import { Metadata } from "next";
+import { pageSeo } from "@/config/seo";
+import type { Metadata } from "next";
 
-const { brand } = siteConfig;
-
-export const metadata: Metadata = {
-  title: "Message Sent",
-  description: `Thank you for contacting ${brand.name}. We will get back to you soon.`,
-};
+export const metadata: Metadata = pageSeo.mailSuccess;
 
 const MailSuccessPage = () => {
   return (

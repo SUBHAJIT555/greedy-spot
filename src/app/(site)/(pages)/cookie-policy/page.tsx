@@ -1,11 +1,8 @@
 import CookiePolicy from "@/components/CookiePolicy";
-import { siteConfig } from "@/config/site";
-import { Metadata } from "next";
+import { pageSeo } from "@/config/seo";
+import type { Metadata } from "next";
 
-export const metadata: Metadata = {
-  title: `Cookie Policy | ${siteConfig.brand.name}`,
-  description: `Cookie Policy for ${siteConfig.brand.name} — how we use cookies and similar technologies.`,
-};
+export const metadata: Metadata = pageSeo.cookiePolicy;
 
 const CookiePolicyPage = () => {
   return (

@@ -1,14 +1,9 @@
 import React from "react";
 import { Wishlist } from "@/components/Wishlist";
-import { siteConfig } from "@/config/site";
-import { Metadata } from "next";
+import { pageSeo } from "@/config/seo";
+import type { Metadata } from "next";
 
-const { brand } = siteConfig;
-
-export const metadata: Metadata = {
-  title: "Wishlist",
-  description: `Your wishlist at ${brand.name}. Save items and buy when you are ready.`,
-};
+export const metadata: Metadata = pageSeo.wishlist;
 
 const WishlistPage = () => {
   return <Wishlist />;

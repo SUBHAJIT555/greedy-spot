@@ -138,10 +138,7 @@ const Footer = () => {
                     Address
                   </p>
                   <p className="mt-1 text-sm font-medium leading-relaxed text-ink">
-                    {siteConfig.brand.address.street}
-                    <br />
-                    {siteConfig.brand.address.city}, {siteConfig.brand.address.state}{" "}
-                    {siteConfig.brand.address.zip}
+                    {siteConfig.brand.address.full}
                   </p>
                 </div>
 

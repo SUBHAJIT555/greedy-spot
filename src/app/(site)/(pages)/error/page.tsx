@@ -1,14 +1,9 @@
 import React from "react";
 import Error from "@/components/Error";
-import { siteConfig } from "@/config/site";
-import { Metadata } from "next";
+import { pageSeo } from "@/config/seo";
+import type { Metadata } from "next";
 
-const { brand } = siteConfig;
-
-export const metadata: Metadata = {
-  title: "Something Went Wrong",
-  description: `An error occurred. Please try again or contact ${brand.name} at ${brand.email.general}.`,
-};
+export const metadata: Metadata = pageSeo.error;
 
 const ErrorPage = () => {
   return (

@@ -1,11 +1,8 @@
 import About from "@/components/About";
-import { siteConfig } from "@/config/site";
-import { Metadata } from "next";
+import { pageSeo } from "@/config/seo";
+import type { Metadata } from "next";
 
-export const metadata: Metadata = {
-  title: `About Us | ${siteConfig.brand.name}`,
-  description: `Learn about ${siteConfig.brand.name}—India's trusted store for electronics, books, stationery, and garments.`,
-};
+export const metadata: Metadata = pageSeo.about;
 
 const AboutPage = () => {
   return <About />;

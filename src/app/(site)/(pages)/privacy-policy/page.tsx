@@ -1,12 +1,8 @@
 import PrivacyPolicy from "@/components/PrivacyPolicy";
-import { siteConfig } from "@/config/site";
+import { pageSeo } from "@/config/seo";
+import type { Metadata } from "next";
 
-import { Metadata } from "next";
-
-export const metadata: Metadata = {
-  title: `Privacy Policy | ${siteConfig.brand.name}`,
-  description: `How ${siteConfig.brand.name} collects, uses, and protects your personal information.`,
-};
+export const metadata: Metadata = pageSeo.privacyPolicy;
 
 const PrivacyPolicyPage = () => {
   return (

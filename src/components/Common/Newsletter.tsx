@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { newsletterSchema, type NewsletterFormData } from "@/lib/schemas";
+import { submitToApi } from "@/lib/submit-api";
 import { siteConfig } from "@/config/site";
 
 const perks = [
@@ -32,18 +33,12 @@ const Newsletter = () => {
     setSuccess(false);
 
     try {
-      const formData = new FormData();
-      formData.append("formType", "newsletter");
-      formData.append("email", data.email);
-
-      const res = await fetch("/api/submit.php", {
-        method: "POST",
-        body: formData,
+      const result = await submitToApi({
+        formType: "newsletter",
+        email: data.email,
       });
 
-      const result = await res.json();
-
-      if (!res.ok) {
+      if (result.success === false) {
         throw new Error(result.error || "Failed to subscribe");
       }
 

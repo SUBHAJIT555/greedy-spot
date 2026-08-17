@@ -24,7 +24,7 @@ export const heroSlides = [
     badgeAccent: "Limited time sale",
     title: "Electronics, Books, Stationery & More",
     description:
-      "Keep shopping hassle-free with Apna Market. Electronics, stationery, and much more—delivered with care.",
+      "Keep shopping hassle-free with Greedy Spot. Electronics, stationery, and much more—delivered with care.",
     cta: "Explore Deals",
     href: "/shop",
     image: "/images/HomePageImages/2.webp",

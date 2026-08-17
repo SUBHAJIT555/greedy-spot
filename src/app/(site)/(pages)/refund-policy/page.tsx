@@ -1,12 +1,8 @@
 import RefundPolicy from "@/components/RefundPolicy";
-import { siteConfig } from "@/config/site";
+import { pageSeo } from "@/config/seo";
+import type { Metadata } from "next";
 
-import { Metadata } from "next";
-
-export const metadata: Metadata = {
-  title: `Refund Policy | ${siteConfig.brand.name}`,
-  description: `${siteConfig.brand.name} refund and return policy. Easy 7-day returns for your peace of mind.`,
-};
+export const metadata: Metadata = pageSeo.refundPolicy;
 
 const RefundPolicyPage = () => {
   return (

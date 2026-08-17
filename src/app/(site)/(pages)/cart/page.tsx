@@ -1,14 +1,9 @@
 import React from "react";
 import Cart from "@/components/Cart";
-import { siteConfig } from "@/config/site";
-import { Metadata } from "next";
+import { pageSeo } from "@/config/seo";
+import type { Metadata } from "next";
 
-const { brand } = siteConfig;
-
-export const metadata: Metadata = {
-  title: "Your Cart",
-  description: `View your cart at ${brand.name}. Review items and proceed to secure checkout.`,
-};
+export const metadata: Metadata = pageSeo.cart;
 
 const CartPage = () => {
   return <Cart />;
